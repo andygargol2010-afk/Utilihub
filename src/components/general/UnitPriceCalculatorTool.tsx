@@ -88,11 +88,11 @@ export function UnitPriceCalculatorTool({ locale = "en" }: { tool?: GeneralTool;
       <div className="text-sm text-muted-foreground space-y-1">
         <p className="font-medium">{es ? "Herramientas relacionadas" : "Related tools"}</p>
         <p>
-          <a href={es ? "/es/herramientas/calculadora-markup" : "/tools/markup-calculator"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-markup" : "/tools/calculadora-markup"} className="underline">
             {es ? "Calculadora de markup" : "Markup calculator"}
           </a>
           {" · "}
-          <a href={es ? "/es/herramientas/calculadora-descuento-sucesivo" : "/tools/successive-discount-calculator"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-descuento-sucesivo" : "/tools/calculadora-descuento-sucesivo"} className="underline">
             {es ? "Calculadora de descuento sucesivo" : "Successive discount calculator"}
           </a>
         </p>
