@@ -23,6 +23,9 @@ export function McdMcmCalculatorTool({ locale = "en" }: { tool?: GeneralTool; lo
     }
     const g = gcd(na, nb);
     const l = lcm(na, nb);
+    if (Number.isNaN(l)) {
+      return { error: es ? "El MCM excede el rango de enteros exactos (2^53). Usa números más pequeños." : "The LCM exceeds the exact integer range (2^53). Use smaller numbers." };
+    }
     return { gcd: g, lcm: l, na, nb };
   }, [a, b, es]);
 
