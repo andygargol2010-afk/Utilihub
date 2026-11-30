@@ -163,7 +163,7 @@ const EXACT_NAMES: Record<string, string> = {
   "unir-pdf": "Unir PDF",
   "dividir-pdf": "Dividir PDF",
   imc: "Calculadora de IMC",
-  "bmr-tdee": "Calculadora BMR y TDEE",
+  "calculadora-tdee": "Calculadora de TDEE (calorías diarias)",
   gpa: "Calculadora de GPA",
   "generador-qr": "Generador de código QR",
   "jwt-decoder": "Decodificador JWT",
