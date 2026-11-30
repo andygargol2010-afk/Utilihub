@@ -79,7 +79,7 @@ export const TOOL_SEO_OVERRIDES_GSC_QUERIES: Record<string, ToolSeoOverride> = {
       },
     ],
   },
-  "calculadora-horas-extras": {
+  "calculadora-horas-extra": {
     metaTitle: "Calculadora de Horas Extra Online — Pago Overtime | UtiliHub",
     metaTitleEs: "Calculadora de horas extra online — pago overtime | UtiliHub",
     metaDescription:
