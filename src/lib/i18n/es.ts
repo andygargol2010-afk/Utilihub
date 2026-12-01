@@ -121,7 +121,7 @@ const EXACT_NAMES: Record<string, string> = {
   calculadora: "Calculadora",
   "calculadora-de-porcentajes": "Calculadora de porcentajes",
   porcentaje: "Porcentaje",
-  "regla-de-tres": "Regla de tres",
+  "calculadora-regla-de-tres": "Regla de tres",
   "calculadora-de-fechas": "Diferencia entre fechas",
   "contador-de-palabras": "Contador de palabras",
   "generador-de-contrasenas": "Generador de contraseñas",
