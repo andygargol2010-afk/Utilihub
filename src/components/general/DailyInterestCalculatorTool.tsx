@@ -1,3 +1,4 @@
+
 import { useState, useMemo } from "react";
 import type { GeneralTool } from "@/lib/general/types";
 
@@ -46,7 +47,7 @@ export function DailyInterestCalculatorTool({ locale = "en" }: { tool?: GeneralT
       <div className="rounded-2xl border bg-muted/30 p-6 space-y-3">
         <p className="text-sm text-muted-foreground">{es ? "Interés diario" : "Daily interest"}</p>
         {result !== null ? (
-          <p className="text-3xl font-semibold">{result}</p>
+          <p className="text-3xl font-semibold">{result.toFixed(2)}</p>
         ) : (
           <p className="text-sm text-muted-foreground">
             {es ? "Principal > 0, tasa ≥ 0, días > 0" : "Principal > 0, rate ≥ 0, days > 0"}
