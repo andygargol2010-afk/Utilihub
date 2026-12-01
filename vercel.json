@@ -7,6 +7,16 @@
   },
   "redirects": [
     {
+      "source": "/vitrina/en",
+      "destination": "/vitrina/EN/",
+      "permanent": true
+    },
+    {
+      "source": "/vitrina/en/",
+      "destination": "/vitrina/EN/",
+      "permanent": true
+    },
+    {
       "source": "/es/",
       "destination": "/es",
       "permanent": true
