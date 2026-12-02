@@ -79,8 +79,8 @@ export function TmbCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
 
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
-        <p>{es ? "Hombre 30 años, 70 kg, 170 cm → ~1645 kcal" : "Male 30y, 70 kg, 170 cm → ~1645 kcal"}</p>
-        <p>{es ? "Mujer 25 años, 60 kg, 165 cm → ~1380 kcal" : "Female 25y, 60 kg, 165 cm → ~1380 kcal"}</p>
+        <p>{es ? "Hombre 30 años, 70 kg, 170 cm → ~1618 kcal" : "Male 30y, 70 kg, 170 cm → ~1618 kcal"}</p>
+        <p>{es ? "Mujer 25 años, 60 kg, 165 cm → ~1345 kcal" : "Female 25y, 60 kg, 165 cm → ~1345 kcal"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
