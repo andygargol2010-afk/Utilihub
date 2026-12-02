@@ -6,6 +6,10 @@ type Locale = "en" | "es";
 const fieldClass = "w-full rounded-xl border bg-background px-3 py-3 text-base";
 const buttonClass = "h-11 rounded-xl border px-4 text-sm font-medium hover:bg-muted";
 
+function round2(v: number): number {
+  return Math.round(v * 100) / 100;
+}
+
 export function IvaCalculatorTool({ locale = "en" }: { tool?: GeneralTool; locale?: Locale }) {
   const es = locale === "es";
   const [net, setNet] = useState("100");
@@ -18,20 +22,21 @@ export function IvaCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
     const r = parseFloat(rate);
     if (!Number.isFinite(n) || !Number.isFinite(r) || n < 0 || r < 0 || r > 100 || Math.abs(n) > 1e12) return null;
     if (mode === "add") {
-      const tax = n * (r / 100);
-      const total = n + tax;
-      return { tax: Math.round(tax * 100) / 100, total: Math.round(total * 100) / 100, base: n };
+      const tax = round2(n * (r / 100));
+      const total = round2(n + tax);
+      return { tax, total, base: round2(n) };
     }
-    const base = n / (1 + r / 100);
-    const tax = n - base;
-    return { tax: Math.round(tax * 100) / 100, total: n, base: Math.round(base * 100) / 100 };
+    const baseRaw = n / (1 + r / 100);
+    const base = round2(baseRaw);
+    const tax = round2(n - baseRaw);
+    return { tax, total: round2(n), base };
   }, [net, rate, mode]);
 
   async function copy() {
     if (!result) return;
     const text = es
-      ? `Base: ${result.base} | IVA: ${result.tax} | Total: ${result.total}`
-      : `Base: ${result.base} | Tax: ${result.tax} | Total: ${result.total}`;
+      ? `Base: ${result.base.toFixed(2)} | IVA: ${result.tax.toFixed(2)} | Total: ${result.total.toFixed(2)}`
+      : `Base: ${result.base.toFixed(2)} | Tax: ${result.tax.toFixed(2)} | Total: ${result.total.toFixed(2)}`;
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
@@ -54,11 +59,11 @@ export function IvaCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
         <p className="text-sm text-muted-foreground">{es ? "Resultado IVA / impuesto" : "VAT / sales tax result"}</p>
         {result ? (
           <div className="space-y-1">
-            <p className="text-3xl font-semibold">{result.total}</p>
+            <p className="text-3xl font-semibold">{result.total.toFixed(2)}</p>
             <p className="text-sm text-muted-foreground">
               {es
-                ? `Base: ${result.base} · IVA (${rate}%): ${result.tax}`
-                : `Base: ${result.base} · Tax (${rate}%): ${result.tax}`}
+                ? `Base: ${result.base.toFixed(2)} · IVA (${rate}%): ${result.tax.toFixed(2)}`
+                : `Base: ${result.base.toFixed(2)} · Tax (${rate}%): ${result.tax.toFixed(2)}`}
             </p>
           </div>
         ) : (
