@@ -66,8 +66,8 @@ export function DiscountPercentageCalculatorTool({ locale = "en" }: { tool?: Gen
 
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
-        <p>$100 with 20% → $80 (save $20)</p>
-        <p>$50 with 15% → $42.50 (save $7.50)</p>
+        <p>{es ? "$100 con 20% → $80 (ahorras $20)" : "$100 with 20% → $80 (save $20)"}</p>
+        <p>{es ? "$50 con 15% → $42.50 (ahorras $7.50)" : "$50 with 15% → $42.50 (save $7.50)"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
