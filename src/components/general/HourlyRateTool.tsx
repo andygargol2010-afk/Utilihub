@@ -55,7 +55,7 @@ export function HourlyRateTool({ locale = "en" }: { tool?: GeneralTool; locale?:
             {es ? `Total horas/año: ${totalHours.toFixed(0)} | Mensual ~${monthly.toFixed(2)}` : `Total hours/year: ${totalHours.toFixed(0)} | Monthly ~${monthly.toFixed(2)}`}
           </p>
         )}
-        {!valid && <p className="text-sm text-amber-600">{es ? "Ingresá horas y semanas > 0" : "Enter hours and weeks > 0"}</p>}
+        {!valid && <p className="text-sm text-amber-600">{es ? "Introduce horas y semanas > 0" : "Enter hours and weeks > 0"}</p>}
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
