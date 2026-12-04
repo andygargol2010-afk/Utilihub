@@ -1,4 +1,3 @@
-
 // Part 2 of 3 — entries of TOOL_SEO_OVERRIDES_PART_01, split from part-01.ts on 2026-11-04. Add new entries in the smallest part.
 import type { ToolSeoOverride } from "../tool-seo-overrides";
 import { TOOL_SEO_OVERRIDES_GROWTH_B2 } from "../tool-seo-overrides-growth-b2";
@@ -125,7 +124,6 @@ export const TOOL_SEO_OVERRIDES_PART_01_PART2: Record<string, ToolSeoOverride> =
       },
     ],
   },
-}
   "conversor-divisas": {
     metaTitle: "Currency Converter — Convert with Your Own Exchange Rate | UtiliHub",
     metaTitleEs: "Conversor de divisas — convertí con tu propia cotización | UtiliHub",
