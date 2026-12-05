@@ -74,7 +74,7 @@ export function CalorieDeficitTool({ locale = "en" }: { tool?: GeneralTool; loca
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
         <p>{es ? "TDEE 2000, 0.5 kg/semana → ~1450 kcal (déficit ~550)" : "TDEE 2000, 0.5 kg/week → ~1450 kcal (deficit ~550)"}</p>
-        <p>{es ? "TDEE 2500, -0.25 kg/semana → ~2750 kcal (superávit ~275)" : "TDEE 2500, -0.25 kg/week → ~2750 kcal (surplus ~275)"}</p>
+        <p>{es ? "TDEE 2500, -0.25 kg/semana → ~2775 kcal (superávit ~275)" : "TDEE 2500, -0.25 kg/week → ~2775 kcal (surplus ~275)"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
