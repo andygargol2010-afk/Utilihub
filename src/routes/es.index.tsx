@@ -1,4 +1,5 @@
 import { Suspense, useEffect } from "react";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { DeferredHomeReviews } from "@/components/DeferredHomeReviews";
@@ -224,6 +225,10 @@ function SpanishHome() {
           </div>
         </div>
       </section>
+
+      <div className="container-page">
+        <DeferredAdsterraBanner />
+      </div>
 
       <div className="container-page">
         <Suspense fallback={<HomeCatalogSlot />}>

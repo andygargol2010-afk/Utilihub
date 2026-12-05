@@ -5,30 +5,54 @@ import { CONSENT_EVENT, hasMarketingConsent } from "@/lib/cookie-consent";
 import { useAdFormat } from "@/lib/ads-config";
 
 /**
- * Adsterra banner (highrevenueformat.com invoke.js).
+ * Adsterra banner (bauval.org invoke script, iframe format).
+ * Only the two active zones exist: 728x90 (desktop) and 320x50 (mobile).
  * Script injection is gated by Edge Config kill switch (ads_enabled + formats.banner)
  * and marketing cookie consent. Fail closed when flags are off.
+ *
+ * Each banner runs inside its own srcdoc iframe: atOptions is a window global, so two
+ * banners on one page would overwrite each other if they shared the parent window.
+ * The iframe is created only when the slot is near the viewport.
  */
 const DESKTOP = {
   key: "2cc31e1aeb22c19ee96fba8bf47f8fc0",
   width: 728,
   height: 90,
-  src: "https://www.highrevenueformat.com/2cc31e1aeb22c19ee96fba8bf47f8fc0/invoke.js",
+  src: "https://bauval.org/22/2cc31e1aeb22c19ee96fba8bf47f8fc0",
 };
 
 const MOBILE = {
-  key: "2cc31e1aeb22c19ee96fba8bf47f8fc0",
+  key: "d69308706000e4e2ad37dd09b4ef2be6",
   width: 320,
   height: 50,
-  src: "https://www.highrevenueformat.com/2cc31e1aeb22c19ee96fba8bf47f8fc0/invoke.js",
+  src: "https://bauval.org/22/d69308706000e4e2ad37dd09b4ef2be6",
 };
+
+type Zone = typeof DESKTOP;
+
+/** Official Adsterra snippet, wrapped in a minimal document for the isolated iframe. */
+function bannerDocument(zone: Zone): string {
+  const options = JSON.stringify({
+    key: zone.key,
+    format: "iframe",
+    height: zone.height,
+    width: zone.width,
+    params: {},
+  });
+  return (
+    '<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>' +
+    `<script>atOptions = ${options};</script>` +
+    `<script data-cfasync="false" src="${zone.src}"></script>` +
+    "</body></html>"
+  );
+}
 
 export function AdsterraBanner({ label = "Advertisement" }: { label?: string }) {
   const bannerOn = useAdFormat("banner");
   const slotRef = useRef<HTMLDivElement>(null);
   const [viewport, setViewport] = useState<"mobile" | "desktop" | null>(null);
   const [allowed, setAllowed] = useState(false);
-  const [scale, setScale] = useState(1);
+  const [near, setNear] = useState(false);
 
   useEffect(() => {
     setAllowed(hasMarketingConsent());
@@ -46,63 +70,32 @@ export function AdsterraBanner({ label = "Advertisement" }: { label?: string }) 
     return () => mq.removeEventListener("change", apply);
   }, [bannerOn]);
 
+  // Do not load anything until the slot is close to the viewport.
   useEffect(() => {
-    if (!bannerOn || viewport !== "mobile") {
-      setScale(1);
+    if (!bannerOn || !allowed || near) return;
+    const slot = slotRef.current;
+    if (!slot) return;
+    if (typeof IntersectionObserver !== "function") {
+      setNear(true);
       return;
     }
-    const updateScale = () => {
-      const w = Math.min(window.innerWidth - 32, 728);
-      setScale(Math.min(1, w / 728));
-    };
-    updateScale();
-    window.addEventListener("resize", updateScale);
-    return () => window.removeEventListener("resize", updateScale);
-  }, [bannerOn, viewport]);
-
-  useEffect(() => {
-    if (!bannerOn) return;
-    if (!allowed || !viewport || !slotRef.current || slotRef.current.dataset.loaded === "true") return;
-    const slot = slotRef.current;
-    let cancelled = false;
-    let script: HTMLScriptElement | null = null;
-    const previous = (window as Window & { atOptions?: Record<string, unknown> }).atOptions;
-
-    const inject = () => {
-      if (cancelled || slot.dataset.loaded === "true") return;
-      slot.dataset.loaded = "true";
-      const config = viewport === "desktop" ? DESKTOP : MOBILE;
-      (window as Window & { atOptions?: Record<string, unknown> }).atOptions = {
-        key: config.key,
-        format: "iframe",
-        height: config.height,
-        width: config.width,
-        params: {},
-      };
-      script = document.createElement("script");
-      script.async = true;
-      script.src = config.src;
-      script.dataset.utilihubAd = viewport;
-      slot.appendChild(script);
-    };
-
-    const idle = window.requestIdleCallback;
-    const idleId = typeof idle === "function" ? idle(inject, { timeout: 2000 }) : 0;
-    const timer = typeof idle === "function" ? 0 : window.setTimeout(inject, 1500);
-
-    return () => {
-      cancelled = true;
-      if (idleId) window.cancelIdleCallback?.(idleId);
-      if (timer) window.clearTimeout(timer);
-      if (previous) (window as Window & { atOptions?: Record<string, unknown> }).atOptions = previous;
-      script?.remove();
-      if (slot.dataset.loaded) delete slot.dataset.loaded;
-      slot.replaceChildren();
-    };
-  }, [bannerOn, allowed, viewport]);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setNear(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" },
+    );
+    observer.observe(slot);
+    return () => observer.disconnect();
+  }, [bannerOn, allowed, near]);
 
   // Collapse completely when kill switch is off — no reserved box, no layout weight.
   if (!bannerOn) return null;
+
+  const zone = viewport === "mobile" ? MOBILE : DESKTOP;
 
   return (
     <aside
@@ -112,18 +105,25 @@ export function AdsterraBanner({ label = "Advertisement" }: { label?: string }) 
       <div className="flex min-h-7 items-center justify-center px-2 pt-1 text-[10px] font-semibold uppercase tracking-[.14em] text-muted-foreground">
         {label}
       </div>
-      <div
-        className="relative mx-auto w-full max-w-[728px] overflow-hidden pb-2"
-        style={{ aspectRatio: "728 / 90" }}
-      >
-        <div
-          ref={slotRef}
-          className="flex h-[90px] w-[728px] items-center justify-center [&_iframe]:max-w-none"
-          style={{
-            transform: viewport === "mobile" && scale < 1 ? `scale(${scale})` : undefined,
-            transformOrigin: "top center",
-          }}
-        />
+      {/* Height is reserved by CSS (50px mobile / 90px desktop) so the page never shifts. */}
+      <div className="mx-auto flex h-[50px] w-full max-w-[728px] items-center justify-center overflow-hidden pb-2 md:h-[90px]">
+        <div ref={slotRef} className="flex h-full w-full items-center justify-center">
+          {allowed && near && viewport ? (
+            <iframe
+              key={zone.key}
+              title={label}
+              srcDoc={bannerDocument(zone)}
+              width={zone.width}
+              height={zone.height}
+              scrolling="no"
+              loading="lazy"
+              sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+              referrerPolicy="no-referrer-when-downgrade"
+              style={{ border: 0, width: zone.width, maxWidth: "100%", height: zone.height }}
+              data-utilihub-ad={viewport}
+            />
+          ) : null}
+        </div>
       </div>
     </aside>
   );

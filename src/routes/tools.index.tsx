@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { createFileRoute } from "@tanstack/react-router";
 import { DeferredBreadcrumbs } from "@/components/DeferredBreadcrumbs";
 import { absoluteUrl, hreflangLinks, ogImage } from "@/lib/seo";
@@ -115,6 +116,7 @@ function ToolsIndex() {
           <ToolSearch />
         </Suspense>
       </div>
+      <DeferredAdsterraBanner />
     </div>
   );
 }

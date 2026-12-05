@@ -24,7 +24,10 @@ export function DeferredAdsterraBanner({ label = "Advertisement" }: { label?: st
   );
 }
 
-/** Matches the reserved box in AdsterraBanner while the chunk loads (only when ads on). */
+/**
+ * Matches the reserved box in AdsterraBanner while the chunk loads (only when ads on).
+ * Same heights (50px mobile / 90px desktop) so the real banner never shifts the page.
+ */
 function AdsterraBannerSlot({ label }: { label: string }) {
   return (
     <aside
@@ -34,12 +37,7 @@ function AdsterraBannerSlot({ label }: { label: string }) {
       <div className="flex min-h-7 items-center justify-center px-2 pt-1 text-[10px] font-semibold uppercase tracking-[.14em] text-muted-foreground">
         {label}
       </div>
-      <div
-        className="relative mx-auto w-full max-w-[728px] overflow-hidden pb-2"
-        style={{ aspectRatio: "728 / 90" }}
-      >
-        <div className="flex h-[90px] w-[728px] items-center justify-center" />
-      </div>
+      <div className="mx-auto flex h-[50px] w-full max-w-[728px] items-center justify-center overflow-hidden pb-2 md:h-[90px]" />
     </aside>
   );
 }

@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { SIMULATORS, simBadge, simSummary, simTagLabel, type SimTheme } from "@/lib/simulators/catalog";
 import { absoluteUrl, cleanDescription, ogImage, SITE_NAME } from "@/lib/seo";
 
@@ -89,6 +90,7 @@ function SimulatorsHubEn() {
             </Link>
           ))}
         </div>
+        <DeferredAdsterraBanner />
       </div>
     </div>
   );

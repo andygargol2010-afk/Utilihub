@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { createFileRoute } from "@tanstack/react-router";
 import { absoluteUrl, cleanDescription, ogImage, SITE_NAME } from "@/lib/seo";
 
@@ -60,8 +61,13 @@ function GamesListingSlot() {
 
 function GamesHubEs() {
   return (
-    <Suspense fallback={<GamesListingSlot />}>
-      <GamesCatalog locale="es" />
-    </Suspense>
+    <>
+      <Suspense fallback={<GamesListingSlot />}>
+        <GamesCatalog locale="es" />
+      </Suspense>
+      <div className="container-page">
+        <DeferredAdsterraBanner />
+      </div>
+    </>
   );
 }
