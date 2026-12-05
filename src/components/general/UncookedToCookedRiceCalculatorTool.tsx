@@ -56,7 +56,7 @@ export function UncookedToCookedRiceCalculatorTool({ locale = "en" }: { tool?: G
           </>
         ) : (
           <p className="text-sm text-muted-foreground">
-            {es ? "Ingresá gramos positivos" : "Enter positive grams"}
+            {es ? "Introduce gramos positivos" : "Enter positive grams"}
           </p>
         )}
       </div>
