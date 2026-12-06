@@ -93,11 +93,11 @@ export function SavingsRateCalculatorTool({ locale = "en" }: { tool?: GeneralToo
       <div className="text-sm text-muted-foreground space-y-1">
         <p className="font-medium">{es ? "Herramientas relacionadas" : "Related tools"}</p>
         <p>
-          <a href={es ? "/es/calculadora-precio-por-unidad" : "/calculadora-precio-por-unidad"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-precio-por-unidad" : "/tools/calculadora-precio-por-unidad"} className="underline">
             {es ? "Calculadora de precio por unidad" : "Unit price calculator"}
           </a>
           {" · "}
-          <a href={es ? "/es/calculadora-markup" : "/calculadora-markup"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-markup" : "/tools/calculadora-markup"} className="underline">
             {es ? "Calculadora de markup" : "Markup calculator"}
           </a>
         </p>
