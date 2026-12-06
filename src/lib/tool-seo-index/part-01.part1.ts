@@ -118,5 +118,60 @@ export const TOOL_SEO_OVERRIDES_PART_01_PART1: Record<string, ToolSeoOverride> =
         a: "No. Solo calcula capital e interés. Gastos de origen, seguros o impuestos no están incluidos en la cuota calculada.",
       },
     ],
+  },,
+
+  "propina": {
+    metaTitle: "Tip Calculator — Tip Amount, Total & Split | UtiliHub",
+    metaTitleEs: "Calculadora de propinas — cuánto dejar y total por persona | UtiliHub",
+    metaDescription:
+      "Free tip calculator: enter the bill and the tip percentage to get the tip, the total, and the split per person. Formula and examples, runs in your browser.",
+    metaDescriptionEs:
+      "Calculadora de propinas gratis: ingresá el monto y el porcentaje para obtener la propina, el total y cuánto paga cada persona. Con fórmula y ejemplos.",
+    about: [
+      "Tip = bill × percentage ÷ 100, and total = bill + tip. Example: a 45 bill with a 15% tip adds 6.75, for a total of 51.75.",
+      "If you split the bill, the tool also divides the total (with tip) by the number of people, so each person pays the same amount.",
+    ],
+    aboutEs: [
+      "Propina = monto × porcentaje ÷ 100, y total = monto + propina. Ejemplo: una cuenta de 45 con 15% de propina suma 6,75, para un total de 51,75.",
+      "Si dividís la cuenta, la herramienta también reparte el total (con propina) entre la cantidad de personas, para que cada una pague lo mismo.",
+    ],
+    steps: [
+      "Enter the bill amount before the tip.",
+      "Enter the tip percentage (10–20% is the usual range for table service).",
+      "Read the tip, the total, and the amount per person if you split the bill.",
+    ],
+    stepsEs: [
+      "Ingresá el monto de la cuenta sin propina.",
+      "Ingresá el porcentaje de propina (10–20% es el rango habitual en restaurantes).",
+      "Leé la propina, el total y cuánto paga cada persona si dividís la cuenta.",
+    ],
+    faq: [
+      {
+        q: "How do I calculate a 15% tip?",
+        a: "Multiply the bill by 15 and divide by 100. Example: 45 × 15 ÷ 100 = 6.75, so the total is 51.75.",
+      },
+      {
+        q: "Should the tip be calculated before or after tax?",
+        a: "Custom is to tip on the pre-tax amount, but many people simply tip on the final bill for simplicity. Pick one and be consistent.",
+      },
+      {
+        q: "How does the per-person split work?",
+        a: "The total (bill + tip) is divided evenly by the number of people. Example: 51.75 among 3 people is 17.25 each.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Cómo se calcula una propina del 15%?",
+        a: "Multiplicá la cuenta por 15 y dividí por 100. Ejemplo: 45 × 15 ÷ 100 = 6,75, así que el total es 51,75.",
+      },
+      {
+        q: "¿La propina se calcula antes o después de los impuestos?",
+        a: "Lo habitual es calcularla sobre el monto sin impuestos, aunque mucha gente la calcula sobre el total final por simplicidad. Elegí un criterio y sé consistente.",
+      },
+      {
+        q: "¿Cómo funciona la división por persona?",
+        a: "El total (cuenta + propina) se reparte en partes iguales. Ejemplo: 51,75 entre 3 personas son 17,25 cada una.",
+      },
+    ],
   },
 };
