@@ -16,7 +16,7 @@ const tool = makeTool(
   {
     title: "Effective Annual Rate Calculator — Nominal to EAR | UtiliHub",
     description: "Free calculator: convert nominal annual rate and compounding periods to the effective annual rate (EAR). Local browser calculation, no signup.",
-    summaryEs: "Convertí una tasa nominal anual a la tasa efectiva anual (EAR) según la frecuencia de capitalización.",
+    summaryEs: "Convierte una tasa nominal anual a la tasa efectiva anual (EAR) según la frecuencia de capitalización.",
   },
 );
 tool.faq.push(
