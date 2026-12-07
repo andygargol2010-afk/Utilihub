@@ -53,7 +53,7 @@ export function TimeTool({ tool, locale = "en" }: { tool: GeneralTool; locale?: 
           return s - 1;
         });
       }
-    }, 100);
+    }, tool.slug === "cronometro" ? 100 : 1000);
     return () => window.clearInterval(id);
   }, [tool.slug, running, startedAt]);
 
