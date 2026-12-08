@@ -52,7 +52,9 @@ export function GameSecondaryButton({
 }
 
 export function gameHubPath(locale: GameLocale) {
-  return locale === "es" ? "/es/juegos" : "/games";
+  if (locale === "es") return "/es/juegos";
+  if (locale === "pt") return "/pt/jogos";
+  return "/games";
 }
 
 export { gamePath };
