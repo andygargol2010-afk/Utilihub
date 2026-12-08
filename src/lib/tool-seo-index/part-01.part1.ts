@@ -174,4 +174,59 @@ export const TOOL_SEO_OVERRIDES_PART_01_PART1: Record<string, ToolSeoOverride> =
       },
     ],
   },
+
+  "calculadora-interes-compuesto": {
+    metaTitle: "Compound Interest Calculator — A = P(1+r/n)^nt | UtiliHub",
+    metaTitleEs: "Calculadora de interés compuesto — fórmula y evolución del capital | UtiliHub",
+    metaDescription:
+      "Free compound interest calculator: principal, annual rate, time and compounding frequency give you the final amount and interest earned. Formula and example included.",
+    metaDescriptionEs:
+      "Calculadora de interés compuesto gratis: ingresá capital, tasa anual, plazo y frecuencia de capitalización para obtener el monto final y el interés generado. Con fórmula y ejemplo.",
+    about: [
+      "Compound interest uses the formula A = P × (1 + r/n)^(n×t), where P is the principal, r the annual rate (as a decimal), n the compounding frequency per year, and t the time in years. The interest earned is A − P.",
+      "Example: $1,000 at 8% annual, compounded monthly, for 5 years gives A = 1000 × (1 + 0.08/12)^60 ≈ $1,489.85, so the interest earned is about $489.85.",
+    ],
+    aboutEs: [
+      "El interés compuesto usa la fórmula A = P × (1 + r/n)^(n×t), donde P es el capital inicial, r la tasa anual (en decimal), n la cantidad de capitalizaciones por año y t el plazo en años. El interés generado es A − P.",
+      "Ejemplo: $1.000 al 8% anual capitalizado mensualmente durante 5 años da A = 1000 × (1 + 0,08/12)^60 ≈ $1.489,85, es decir, unos $489,85 de interés generado.",
+    ],
+    steps: [
+      "Enter the initial principal and the annual interest rate.",
+      "Enter the time in years and how often interest is compounded (monthly, quarterly, or annually).",
+      "Read the final amount and the interest earned; the calculation runs in your browser.",
+    ],
+    stepsEs: [
+      "Ingresá el capital inicial y la tasa de interés anual.",
+      "Ingresá el plazo en años y la frecuencia de capitalización (mensual, trimestral o anual).",
+      "Leé el monto final y el interés generado; el cálculo se hace en tu navegador.",
+    ],
+    faq: [
+      {
+        q: "What is the compound interest formula?",
+        a: "A = P × (1 + r/n)^(n×t). Example: $1,000 at 8% annual compounded monthly for 5 years grows to about $1,489.85.",
+      },
+      {
+        q: "What is the difference between simple and compound interest?",
+        a: "Simple interest is calculated only on the principal ($1,000 at 8% for 5 years is $400). Compound interest also earns interest on accumulated interest, giving about $489.85 in the same example.",
+      },
+      {
+        q: "Does more frequent compounding mean more interest?",
+        a: "Yes, but with diminishing returns. At 8% for 5 years, monthly compounding gives about $1,489.85 while annual compounding gives $1,469.33.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Cuál es la fórmula del interés compuesto?",
+        a: "A = P × (1 + r/n)^(n×t). Ejemplo: $1.000 al 8% anual capitalizado mensualmente durante 5 años crece a unos $1.489,85.",
+      },
+      {
+        q: "¿Qué diferencia hay entre interés simple y compuesto?",
+        a: "El interés simple se calcula solo sobre el capital inicial ($1.000 al 8% durante 5 años son $400). El compuesto también gana interés sobre los intereses acumulados, unos $489,85 en el mismo ejemplo.",
+      },
+      {
+        q: "¿Capitalizar más veces da más interés?",
+        a: "Sí, pero con rendimientos decrecientes. Al 8% durante 5 años, la capitalización mensual da unos $1.489,85 y la anual $1.469,33.",
+      },
+    ],
+  },
 };
