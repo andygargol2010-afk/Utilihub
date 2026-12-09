@@ -118,7 +118,7 @@ export const TOOL_SEO_OVERRIDES_PART_01_PART1: Record<string, ToolSeoOverride> =
         a: "No. Solo calcula capital e interés. Gastos de origen, seguros o impuestos no están incluidos en la cuota calculada.",
       },
     ],
-  },,
+  },
 
   "propina": {
     metaTitle: "Tip Calculator — Tip Amount, Total & Split | UtiliHub",
