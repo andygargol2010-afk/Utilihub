@@ -96,7 +96,7 @@ export function GreatCircleDistanceCalculatorTool({ locale = "en" }: { tool?: Ge
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
         <p>NY (40.7128, -74.0060) → Londres (51.5074, -0.1278) ≈ 5570 km</p>
-        <p>Madrid (40.4168, -3.7038) → Buenos Aires (-34.6037, -58.3816) ≈ 10014 km</p>
+        <p>Madrid (40.4168, -3.7038) → Buenos Aires (-34.6037, -58.3816) ≈ 10045 km</p>
       </div>
 
       <div className="text-sm space-y-1">
