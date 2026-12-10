@@ -54,4 +54,66 @@ export const FINANCE_SEO_BLOCK4_PART2: Record<string, FinanceSeoBlock4> = {
       },
     ],
   },
+  "valor-actual-neto": {
+    metaTitle: "NPV Calculator — Net Present Value | UtiliHub",
+    metaTitleEs: "Calculadora de VAN — valor actual neto | UtiliHub",
+    metaDescription:
+      "Free NPV calculator. Discount future cash flows at your rate and decide if an investment adds value. Formula, example, and FAQ.",
+    metaDescriptionEs:
+      "Calculadora de VAN gratis. Descontá los flujos futuros a tu tasa y decidí si una inversión agrega valor. Fórmula, ejemplo y FAQ.",
+    intro:
+      "Net present value discounts each future cash flow to today at your discount rate and subtracts the initial investment: NPV = −C0 + Σ CFt / (1 + r)^t. A positive NPV means the project returns more than your required rate.",
+    introEs:
+      "El valor actual neto descuenta cada flujo futuro a hoy con tu tasa de descuento y resta la inversión inicial: VAN = −C0 + Σ CFt / (1 + r)^t. Un VAN positivo significa que el proyecto rinde más que tu tasa exigida.",
+    about: [
+      "NPV compares money across time. One dollar received in five years is worth less than a dollar today because today's dollar could be invested at your discount rate. Discounting each cash flow puts everything in today's terms.",
+      "The classic rule: accept projects with NPV > 0 and reject those with NPV < 0. Between mutually exclusive options, prefer the higher NPV at the same risk and horizon.",
+      "This calculator uses a constant annual cash flow, the most common quick check. For irregular cash flows or changing rates, discount each year separately; the decision logic stays the same.",
+    ],
+    aboutEs: [
+      "El VAN compara dinero en el tiempo: un dólar recibido en cinco años vale menos que uno hoy, porque el de hoy puede invertirse a tu tasa de descuento. Descontar cada flujo lo lleva todo a valores de hoy.",
+      "La regla clásica: aceptá proyectos con VAN > 0 y rechazá los de VAN < 0. Entre opciones excluyentes, elegí el VAN más alto con igual riesgo y horizonte.",
+      "Esta calculadora usa un flujo anual constante, el chequeo rápido más habitual. Para flujos irregulares o tasas cambiantes, descontá cada año por separado; la lógica de decisión no cambia.",
+    ],
+    steps: [
+      "Enter the initial investment (as a positive amount).",
+      "Enter the annual cash flow, the discount rate, and the number of years.",
+      "Read the NPV and the indicative decision.",
+      "Test a higher discount rate to see how sensitive the project is to your required return.",
+    ],
+    stepsEs: [
+      "Ingresá la inversión inicial (como monto positivo).",
+      "Ingresá el flujo anual, la tasa de descuento y la cantidad de años.",
+      "Leé el VAN y la decisión indicativa.",
+      "Probá una tasa más alta para ver qué tan sensible es el proyecto a tu retorno exigido.",
+    ],
+    faq: [
+      {
+        q: "What discount rate should I use?",
+        a: "A common choice is your cost of capital or the return of a comparable alternative investment with similar risk. A higher rate makes NPV stricter with risky or distant cash flows.",
+      },
+      {
+        q: "NPV vs IRR?",
+        a: "IRR is the discount rate that makes NPV zero. NPV gives an absolute value and handles varying rates better; IRR is easier to compare but can be misleading between projects of different size or duration.",
+      },
+      {
+        q: "What does a negative NPV mean?",
+        a: "That the projected cash flows, discounted at your rate, do not recover the initial investment. It does not mean the project loses cash, only that it underperforms your required return.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Qué tasa de descuento uso?",
+        a: "Una opción habitual es tu costo de capital o el retorno de una alternativa comparable con riesgo similar. Una tasa más alta hace el VAN más exigente con flujos lejanos o riesgosos.",
+      },
+      {
+        q: "¿VAN o TIR?",
+        a: "La TIR es la tasa que hace el VAN igual a cero. El VAN da un valor absoluto y tolera mejor tasas variables; la TIR es más fácil de comparar pero puede inducir a error entre proyectos de distinto tamaño o duración.",
+      },
+      {
+        q: "¿Qué significa un VAN negativo?",
+        a: "Que los flujos proyectados, descontados a tu tasa, no recuperan la inversión inicial. No significa que el proyecto pierda efectivo, solo que rinde menos que tu retorno exigido.",
+      },
+    ],
+  },
 };
