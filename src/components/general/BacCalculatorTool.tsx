@@ -56,7 +56,7 @@ export function BacCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
         ) : (
           <p className="text-sm text-muted-foreground">{es ? "Introduce valores válidos" : "Enter valid values"}</p>
         )}
-        <p className="text-xs text-muted-foreground">{es ? "Estimación aproximada. No uses para decidir conducir." : "Rough estimate only. Do not use to decide driving."}</p>
+        <p className="text-xs text-muted-foreground">{es ? "Estimación aproximada. No la uses para decidir si puedes conducir." : "Rough estimate only. Do not use it to decide whether you can drive."}</p>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
