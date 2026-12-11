@@ -96,8 +96,8 @@ export function DailyCaloriesCalculatorTool({ locale = "en" }: { tool?: GeneralT
 
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
-        <p>{es ? "Hombre 30a, 70kg, 170cm, sedentario → ~1850" : "Male 30y, 70kg, 170cm, sedentary → ~1850"}</p>
-        <p>{es ? "Mujer 25a, 60kg, 165cm, moderado → ~2000" : "Female 25y, 60kg, 165cm, moderate → ~2000"}</p>
+        <p>{es ? "Hombre 30a, 70kg, 170cm, sedentario → ~1941" : "Male 30y, 70kg, 170cm, sedentary → ~1941"}</p>
+        <p>{es ? "Mujer 25a, 60kg, 165cm, moderado → ~2085" : "Female 25y, 60kg, 165cm, moderate → ~2085"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
