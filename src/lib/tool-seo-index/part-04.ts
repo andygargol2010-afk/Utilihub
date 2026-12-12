@@ -279,6 +279,60 @@ export const TOOL_SEO_OVERRIDES_PART_04: Record<string, ToolSeoOverride> = {
       },
     ],
   },
+  "calculadora-costo-por-km": {
+    metaTitle: "Cost per Km Calculator — Travel Cost Per Kilometer | UtiliHub",
+    metaTitleEs: "Calculadora de costo por kilómetro — viajes y transporte | UtiliHub",
+    metaDescription:
+      "Free cost per kilometer calculator: enter the total cost and distance of a trip to get the cost per km instantly, with the formula and examples. No signup.",
+    metaDescriptionEs:
+      "Calculadora de costo por kilómetro gratis: ingresá el costo total y la distancia del viaje para obtener el costo por km al instante, con fórmula y ejemplos. Sin registro.",
+    about: [
+      "Cost per kilometer = total trip cost ÷ distance in km. Example: a 45 EUR trip over 150 km costs 0.30 EUR/km.",
+      "It is the standard metric to compare routes or transport options (fuel, tolls, tickets). The calculation runs entirely in your browser.",
+    ],
+    aboutEs: [
+      "Costo por kilómetro = costo total del viaje ÷ distancia en km. Ejemplo: un viaje de 45 EUR sobre 150 km cuesta 0,30 EUR/km.",
+      "Es la métrica estándar para comparar rutas o medios de transporte (combustible, peajes, pasajes). El cálculo se hace por completo en tu navegador.",
+    ],
+    steps: [
+      "Enter the total cost of the trip (fuel, tolls, tickets).",
+      "Enter the distance in kilometers.",
+      "Read the cost per km; the result updates as you type.",
+    ],
+    stepsEs: [
+      "Ingresá el costo total del viaje (combustible, peajes, pasajes).",
+      "Ingresá la distancia en kilómetros.",
+      "Leé el costo por km; el resultado se actualiza mientras escribís.",
+    ],
+    faq: [
+      {
+        q: "How is cost per km calculated?",
+        a: "Divide the total trip cost by the distance in km: 45 EUR over 150 km = 0.30 EUR/km. Use the same currency for the cost and the result.",
+      },
+      {
+        q: "Should I include the return trip?",
+        a: "If the total cost covers both legs, enter the round-trip distance as well; that keeps the per-km figure consistent.",
+      },
+      {
+        q: "Does the currency matter?",
+        a: "No. The result uses the same currency unit as the cost you enter; only the ratio matters.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Cómo se calcula el costo por km?",
+        a: "Dividí el costo total del viaje por la distancia en km: 45 EUR sobre 150 km = 0,30 EUR/km. Usá la misma moneda para el costo y el resultado.",
+      },
+      {
+        q: "¿Debo incluir la vuelta?",
+        a: "Si el costo total cubre ida y vuelta, ingresá también la distancia del recorrido completo; así el costo por km se mantiene consistente.",
+      },
+      {
+        q: "¿Importa la moneda?",
+        a: "No. El resultado usa la misma unidad de moneda que el costo ingresado; solo importa el cociente.",
+      },
+    ],
+  },
   ...TOOL_SEO_OVERRIDES_ATTENDANCE,
   ...TOOL_SEO_OVERRIDES_HOURS,
   ...TOOL_SEO_OVERRIDES_HARMONIC_MEAN,

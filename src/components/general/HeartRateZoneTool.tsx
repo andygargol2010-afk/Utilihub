@@ -58,7 +58,7 @@ export function HeartRateZoneTool({ locale = "en" }: { tool?: GeneralTool; local
         <p className="text-sm text-muted-foreground">{es ? "Frecuencia cardíaca máxima estimada" : "Estimated max heart rate"}</p>
         <p className="text-3xl font-semibold">{valid ? `${calculatedMax} bpm` : "—"}</p>
         {!valid && ageNum <= 0 && maxHrNum <= 0 && (
-          <p className="text-sm text-amber-600">{es ? "Ingresá edad o FC máxima" : "Enter age or max HR"}</p>
+          <p className="text-sm text-amber-600">{es ? "Introduce edad o FC máxima" : "Enter age or max HR"}</p>
         )}
         {!valid && (ageNum > 0 || maxHrNum > 0) && (
           <p className="text-sm text-amber-600">{es ? "Valor fuera de rango razonable" : "Value outside reasonable range"}</p>
@@ -72,7 +72,7 @@ export function HeartRateZoneTool({ locale = "en" }: { tool?: GeneralTool; local
         </label>
         <label className="block space-y-2 text-sm">
           <span className="font-medium">{es ? "FC máxima conocida (opcional)" : "Known max HR (optional)"}</span>
-          <input type="number" value={maxHr} onChange={(e) => setMaxHr(e.target.value)} className={fieldClass} min="40" max="220" step="1" placeholder={es ? "Dejá vacío para estimar" : "Leave empty to estimate"} />
+          <input type="number" value={maxHr} onChange={(e) => setMaxHr(e.target.value)} className={fieldClass} min="40" max="220" step="1" placeholder={es ? "Deja vacío para estimar" : "Leave empty to estimate"} />
         </label>
       </div>
 

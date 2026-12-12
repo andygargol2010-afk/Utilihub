@@ -52,7 +52,7 @@ export function RuleOf72CalculatorTool({ locale = "en" }: { tool?: GeneralTool; 
           </div>
         ) : (
           <p className="text-sm text-muted-foreground">
-            {es ? "Ingresá una tasa anual positiva" : "Enter a positive annual rate"}
+            {es ? "Introduce una tasa anual positiva" : "Enter a positive annual rate"}
           </p>
         )}
       </div>

@@ -65,7 +65,7 @@ export function EffectiveAnnualRateCalculatorTool({ locale = "en" }: { tool?: Ge
         ) : result && "error" in result ? (
           <p className="text-sm text-destructive">{result.error}</p>
         ) : (
-          <p className="text-sm text-muted-foreground">{es ? "Ingresa valores" : "Enter values"}</p>
+          <p className="text-sm text-muted-foreground">{es ? "Introduce valores" : "Enter values"}</p>
         )}
       </div>
 

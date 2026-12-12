@@ -68,7 +68,7 @@ export function IdealWeightCalculatorTool({ locale = "en" }: { tool?: GeneralToo
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
         <p>{es ? "Hombre 180 cm → ~75.0 kg" : "Male 180 cm → ~75.0 kg"}</p>
-        <p>{es ? "Mujer 160 cm → ~56.0 kg" : "Female 160 cm → ~56.0 kg"}</p>
+        <p>{es ? "Mujer 160 cm → ~52.4 kg" : "Female 160 cm → ~52.4 kg"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

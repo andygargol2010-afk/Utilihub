@@ -124,4 +124,58 @@ export const TOOL_SEO_OVERRIDES_PART_01_PART2: Record<string, ToolSeoOverride> =
       },
     ],
   },
+  "conversor-divisas": {
+    metaTitle: "Currency Converter — Convert with Your Own Exchange Rate | UtiliHub",
+    metaTitleEs: "Conversor de divisas — convertí con tu propia cotización | UtiliHub",
+    metaDescription:
+      "Free currency converter. Enter an amount and your own exchange rate to convert between any two currencies. Instant result, formula shown, runs in your browser.",
+    metaDescriptionEs:
+      "Conversor de divisas gratis. Ingresá un monto y tu propia cotización para convertir entre dos monedas cualesquiera. Resultado instantáneo con la fórmula visible, sin registro.",
+    about: [
+      "This converter multiplies the amount you enter by the exchange rate you provide: converted amount = amount × rate. It works for any currency pair because you supply the rate yourself.",
+      "It is ideal when you already know today's rate from your bank or an exchange site and just need the exact conversion, a reverse conversion, or to compare a margin against the mid-market rate.",
+    ],
+    aboutEs: [
+      "Este conversor multiplica el monto ingresado por la cotización que vos das: monto convertido = monto × cotización. Funciona para cualquier par de monedas porque la tasa la ingresás vos.",
+      "Es ideal cuando ya conocés la cotización del día de tu banco o de un sitio de cambio y solo necesitás la conversión exacta, la inversa, o comparar el margen contra la cotización de mercado.",
+    ],
+    steps: [
+      "Enter the amount you want to convert.",
+      "Enter the exchange rate (units of the target currency per 1 unit of the base currency).",
+      "Read the converted amount; swap the rate for its reciprocal (1 ÷ rate) to convert back.",
+    ],
+    stepsEs: [
+      "Ingresá el monto que querés convertir.",
+      "Ingresá la cotización (unidades de la moneda destino por 1 unidad de la moneda base).",
+      "Leé el monto convertido; para volver a convertir usá el recíproco de la tasa (1 ÷ cotización).",
+    ],
+    faq: [
+      {
+        q: "What formula does the currency converter use?",
+        a: "Converted amount = amount × exchange rate. Example: 100 USD at a rate of 0.92 EUR per USD gives 92 EUR.",
+      },
+      {
+        q: "Does it fetch live exchange rates?",
+        a: "No. You enter the rate yourself, so the tool works offline and always matches the quote from your bank or exchange provider.",
+      },
+      {
+        q: "How do I convert in the opposite direction?",
+        a: "Use the reciprocal rate. If 1 USD = 0.92 EUR, then converting EUR back to USD uses 1 ÷ 0.92 ≈ 1.0870 EUR per USD.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Qué fórmula usa el conversor de divisas?",
+        a: "Monto convertido = monto × cotización. Ejemplo: 100 USD con una cotización de 0,92 EUR por USD dan 92 EUR.",
+      },
+      {
+        q: "¿Trae cotizaciones en vivo?",
+        a: "No. La cotización la ingresás vos, así que la herramienta funciona sin conexión y siempre coincide con la cotización de tu banco o casa de cambio.",
+      },
+      {
+        q: "¿Cómo convierto en sentido inverso?",
+        a: "Usá la cotización recíproca. Si 1 USD = 0,92 EUR, para volver de EUR a USD se usa 1 ÷ 0,92 ≈ 1,0870 EUR por USD.",
+      },
+    ],
+  },
 };

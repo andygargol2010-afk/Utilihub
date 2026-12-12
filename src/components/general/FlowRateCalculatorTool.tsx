@@ -88,11 +88,11 @@ export function FlowRateCalculatorTool({ locale = "en" }: { tool?: GeneralTool; 
       <div className="text-sm text-muted-foreground space-y-1">
         <p className="font-medium">{es ? "Herramientas relacionadas" : "Related tools"}</p>
         <p>
-          <a href={es ? "/es/calculadora-volumen-cilindro" : "/calculadora-volumen-cilindro"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-volumen-cilindro" : "/tools/calculadora-volumen-cilindro"} className="underline">
             {es ? "Volumen de cilindro" : "Cylinder volume"}
           </a>
           {" · "}
-          <a href={es ? "/es/calculadora-densidad" : "/calculadora-densidad"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-densidad" : "/tools/calculadora-densidad"} className="underline">
             {es ? "Calculadora de densidad" : "Density calculator"}
           </a>
         </p>

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GamesCatalog } from "@/components/games/GamesCatalog";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { absoluteUrl, cleanDescription, ogImage, SITE_NAME } from "@/lib/seo";
 
 const title = "Jogos online grátis | UtiliHub";
@@ -33,5 +34,12 @@ export const Route = createFileRoute("/pt/jogos/")({
 });
 
 function GamesHubPt() {
-  return <GamesCatalog locale="pt" />;
+  return (
+    <>
+      <GamesCatalog locale="pt" />
+      <div className="container-page">
+        <DeferredAdsterraBanner />
+      </div>
+    </>
+  );
 }

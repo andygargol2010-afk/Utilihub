@@ -1,4 +1,5 @@
 import { Suspense, useEffect, useMemo, useState } from "react";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { DeferredBreadcrumbs } from "@/components/DeferredBreadcrumbs";
 import { CategoryGuide } from "@/components/CategoryGuide";
@@ -177,6 +178,8 @@ function SpanishCategoryPage() {
       </div>
 
       <CategoryGuide categorySlug={category.slug} categoryName={name} tools={tools} locale="es" />
+
+      <DeferredAdsterraBanner />
 
       <section className="mt-8 border-t border-border/70 pt-6" aria-labelledby="other-categories">
         <h2 id="other-categories" className="text-base font-bold">

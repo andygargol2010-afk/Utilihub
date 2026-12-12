@@ -15,8 +15,8 @@ export function GoldenRatioCalculatorTool({ locale = "en" }: { tool?: GeneralToo
   const result = useMemo(() => {
     const L = parseFloat(length);
     if (isNaN(L) || L <= 0 || L > 1e6) return null;
-    const major = L * PHI;
-    const minor = L / PHI;
+    const major = L / PHI;
+    const minor = L - major;
     return {
       major: major.toFixed(2),
       minor: minor.toFixed(2),
@@ -55,16 +55,16 @@ export function GoldenRatioCalculatorTool({ locale = "en" }: { tool?: GeneralToo
       </div>
 
       <label className="block space-y-2 text-sm">
-        <span className="font-medium">{es ? "Longitud base" : "Base length"}</span>
+        <span className="font-medium">{es ? "Longitud total" : "Total length"}</span>
         <input type="number" step="any" min="0" value={length} onChange={(e) => setLength(e.target.value)} className={fieldClass} />
       </label>
 
-      <p className="text-sm text-muted-foreground">{es ? "Fórmula: mayor = L × φ, menor = L / φ, φ ≈ 1.618" : "Formula: major = L × φ, minor = L / φ, φ ≈ 1.618"}</p>
+      <p className="text-sm text-muted-foreground">{es ? "Fórmula: mayor = L / φ (≈ 61,8% de L), menor = L − mayor (≈ 38,2%), φ ≈ 1.618" : "Formula: major = L / φ (≈ 61.8% of L), minor = L − major (≈ 38.2%), φ ≈ 1.618"}</p>
 
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
-        <p>{es ? "100 → mayor 161.80, menor 61.80" : "100 → major 161.80, minor 61.80"}</p>
-        <p>{es ? "200 → mayor 323.61, menor 123.61" : "200 → major 323.61, minor 123.61"}</p>
+        <p>{es ? "100 → mayor 61.80, menor 38.20" : "100 → major 61.80, minor 38.20"}</p>
+        <p>{es ? "200 → mayor 123.61, menor 76.39" : "200 → major 123.61, minor 76.39"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

@@ -52,7 +52,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "dns-prefetch", href: "https://www.highrevenueformat.com" },
+      { rel: "dns-prefetch", href: "https://bauval.org" },
       { rel: "icon", href: "/google-favicon-16.png", type: "image/png", sizes: "16x16" },
       { rel: "icon", href: "/google-favicon-32.png", type: "image/png", sizes: "32x32" },
       { rel: "icon", href: "/google-favicon-48.png", type: "image/png", sizes: "48x48" },

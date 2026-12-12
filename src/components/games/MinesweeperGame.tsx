@@ -251,7 +251,7 @@ export function MinesweeperGame({ locale = "en" }: { locale?: GameLocale }) {
     // footer
     ctx.fillStyle = "#64748b";
     ctx.font = "11px system-ui";
-    ctx.fillText("utilihub.app", canvas.width / 2, canvas.height - 12);
+    ctx.fillText("utilihub.net", canvas.width / 2, canvas.height - 12);
     const a = document.createElement("a");
     a.href = canvas.toDataURL("image/png");
     a.download = `utilihub-minesweeper-${diff}-${seed ?? "board"}.png`;

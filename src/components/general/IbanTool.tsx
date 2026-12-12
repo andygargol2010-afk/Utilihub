@@ -14,7 +14,7 @@ export function IbanTool({ locale = "en" }: { tool: GeneralTool; locale?: Locale
   const result = useMemo(() => checkIban(raw), [raw]);
 
   const statusText = (() => {
-    if (result.status === "empty") return es ? "Pegá un IBAN para comprobarlo." : "Paste an IBAN to check it.";
+    if (result.status === "empty") return es ? "Pega un IBAN para comprobarlo." : "Paste an IBAN to check it.";
     if (result.status === "format") return es ? "Formato inválido: 2 letras, 2 dígitos y 11–30 caracteres alfanuméricos (máx. 34)." : "Invalid format: 2 letters, 2 digits, then 11–30 alphanumeric characters (max 34).";
     if (result.status === "length") return es
       ? `Longitud ${result.actualLength}; ${result.country} exige ${result.expectedLength}.`

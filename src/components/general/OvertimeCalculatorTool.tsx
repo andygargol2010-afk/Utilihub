@@ -137,8 +137,8 @@ export function OvertimeCalculatorTool({ locale = "en" }: { tool?: GeneralTool; 
             {es ? "Interés simple" : "Simple interest"}
           </a>
           {" · "}
-          <a href={es ? "/es/herramientas/calculadora-horas-trabajadas" : "/tools/calculadora-horas-trabajadas"} className="underline text-primary">
-            {es ? "Horas trabajadas" : "Hours worked"}
+          <a href={es ? "/es/herramientas/calculadora-horas-a-decimal" : "/tools/calculadora-horas-a-decimal"} className="underline text-primary">
+            {es ? "Horas a decimal" : "Hours to decimal"}
           </a>
         </p>
       </div>

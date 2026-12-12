@@ -107,11 +107,11 @@ export function TablespoonMlConverterTool({ locale = "en" }: { tool?: GeneralToo
       <div className="text-sm text-muted-foreground space-y-1">
         <p className="font-medium">{es ? "Herramientas relacionadas" : "Related tools"}</p>
         <p>
-          <a href={es ? "/es/calculadora-agua-arroz" : "/calculadora-agua-arroz"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-agua-arroz" : "/tools/calculadora-agua-arroz"} className="underline">
             {es ? "Calculadora de agua para arroz" : "Rice water calculator"}
           </a>
           {" · "}
-          <a href={es ? "/es/calculadora-porciones-pizza" : "/calculadora-porciones-pizza"} className="underline">
+          <a href={es ? "/es/herramientas/calculadora-porciones-pizza" : "/tools/calculadora-porciones-pizza"} className="underline">
             {es ? "Calculadora de porciones de pizza" : "Pizza portions calculator"}
           </a>
         </p>

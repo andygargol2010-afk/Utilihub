@@ -1,9 +1,9 @@
 import { Suspense, useEffect } from "react";
+import { DeferredAdsterraBanner } from "@/components/DeferredAdsterraBanner";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { DeferredHomeReviews } from "@/components/DeferredHomeReviews";
 import { HomeCatalogSlot } from "@/components/home-catalog-slot";
-import { AdBanner } from "@/components/AdBanner";
 import { absoluteUrl, ogImage, SITE_NAME, websiteSchema } from "@/lib/seo";
 import { loadHomeCatalog } from "./-index.part1";
 import { title, description, goRandomExperience, HomeToolCount, HomeSearch, DailyExperienceSpotlight, ExperienceDiscoveryRail, HomeValuePath, HomeCatalogRest } from "./-index.part2";
@@ -196,7 +196,9 @@ function HomePage() {
           </div>
         </div>
       </section>
-      <AdBanner />
+      <div className="container-page">
+        <DeferredAdsterraBanner />
+      </div>
       <div className="container-page">
         <Suspense fallback={<HomeCatalogSlot />}>
           <HomeCatalogRest locale="en" />
