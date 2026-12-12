@@ -258,4 +258,3 @@ export function DewPointTool({ locale = "en" }: { tool: GeneralTool; locale?: Lo
     </div>
   );
 }
-resource
