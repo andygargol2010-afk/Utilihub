@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+successfully downloaded text file (SHA: b69f479e4e71446d891be0a3d7a91bbe8abf97ba)textimport { useMemo, useState } from "react";
 import type { GeneralTool } from "@/lib/general/types";
 import type { Locale } from "@/lib/i18n/locale";
 import { inputClass } from "./DewPointTool.part1";
@@ -246,7 +246,7 @@ export function DewPointTool({ locale = "en" }: { tool: GeneralTool; locale?: Lo
         </div>
         <p className="text-sm text-muted-foreground">
           {es ? "Herramientas relacionadas: " : "Related tools: "}
-          <a className="underline" href={es ? "/es/herramientas/calculadora-sensacion-termica" : "/tools/heat-index-and-wind-chill"}>
+          <a className="underline" href={es ? "/es/herramientas/calculadora-sensacion-termica" : "/tools/calculadora-sensacion-termica"}>
             {es ? "Sensación térmica / índice de calor" : "Heat index & wind chill"}
           </a>
           {" · "}
@@ -258,3 +258,4 @@ export function DewPointTool({ locale = "en" }: { tool: GeneralTool; locale?: Lo
     </div>
   );
 }
+resource
