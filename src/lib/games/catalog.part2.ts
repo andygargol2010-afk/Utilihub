@@ -98,7 +98,7 @@ export const GAMES: readonly GameDef[] = [
     tag: "puzzle",
     emoji: "🔤",
     summaryEn: "Interactive classic Hangman. Select category, guess letters, progressive SVG hangman, win/lose with stats, share PNG or URL.",
-    summaryEs: "Ahorcado clásico interactivo. Seleccioná categoría, adiviná letras, figura SVG progresiva, ganar/perder con stats, compartir PNG o URL.",
+    summaryEs: "Ahorcado clásico interactivo. Seleccioná categoría, adiviná letras, figura SVG progresiva, ganar/perder con estadísticas, compartir PNG o URL.",
     hasScore: false,
   },
   {
