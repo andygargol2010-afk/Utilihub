@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: b69f479e4e71446d891be0a3d7a91bbe8abf97ba)textimport { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import type { GeneralTool } from "@/lib/general/types";
 import type { Locale } from "@/lib/i18n/locale";
 import { inputClass } from "./DewPointTool.part1";
