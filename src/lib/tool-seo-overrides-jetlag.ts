@@ -7,7 +7,7 @@ export const TOOL_SEO_OVERRIDES_JETLAG: Record<string, ToolSeoOverride> = {
     metaDescription:
       "Plan pre-trip bedtimes from the UTC offset gap. New York −5 to London 0 is +5 h east: 23:00, 22:00, 21:00, 20:00 over 3 days at 1 h/day.",
     metaDescriptionEs:
-      "Armá horarios de cama antes del vuelo con el desfase UTC. Nueva York −5 a Londres 0 son +5 h al este: 23:00, 22:00, 21:00 y 20:00 en 3 días a 1 h/día.",
+      "Arma horarios de cama antes del vuelo con el desfase UTC. Nueva York −5 a Londres 0 son +5 h al este: 23:00, 22:00, 21:00 y 20:00 en 3 días a 1 h/día.",
     about: [
       "The signed shift is destination UTC minus origin UTC, folded into (−12, 12]. A positive value means the destination clock is ahead, so bedtimes move earlier.",
       "This is not the existing hour-difference subtractor and not a flight-duration tool. It emits a day-by-day bedtime on the origin clock, capped per day.",
@@ -21,8 +21,8 @@ export const TOOL_SEO_OVERRIDES_JETLAG: Record<string, ToolSeoOverride> = {
       "Set the east and west daily caps. East advances sleep; west delays it. Copy the plan or reset to clear the form.",
     ],
     stepsEs: [
-      "Cargá offsets UTC de origen y destino en horas, la hora de cama HH:MM y los días antes de salir. Un campo vacío no calcula.",
-      "Definí el tope diario al este y al oeste. Al este se adelanta; al oeste se atrasa. Copiá el plan o reiniciá para vaciar.",
+      "Carga offsets UTC de origen y destino en horas, la hora de cama HH:MM y los días antes de salir. Un campo vacío no calcula.",
+      "Define el tope diario al este y al oeste. Al este se adelanta; al oeste se atrasa. Copia el plan o reinicia para vaciar.",
     ],
     faq: [
       {
