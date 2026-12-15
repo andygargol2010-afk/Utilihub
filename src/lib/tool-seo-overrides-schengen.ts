@@ -7,7 +7,7 @@ export const TOOL_SEO_OVERRIDES_SCHENGEN: Record<string, ToolSeoOverride> = {
     metaDescription:
       "Count days used and days left under the Schengen 90-in-180 short-stay rule. Overlapping stays count once. Free, in the browser.",
     metaDescriptionEs:
-      "Contá días usados y días restantes con la regla Schengen de 90 en 180. Las estancias solapadas cuentan una sola vez. Gratis, en el navegador.",
+      "Cuenta días usados y días restantes con la regla Schengen de 90 en 180. Las estancias solapadas cuentan una sola vez. Gratis, en el navegador.",
     about: [
       "The short-stay rule allows 90 days of presence in any rolling 180-day window across the Schengen area. The window ends on the reference date and starts 179 days earlier, so it covers 180 calendar days.",
       "Entry and exit both count. A stay from 1 Jan to 10 Jan is 10 days. Overlapping stays count once for each calendar day. Days after the reference date are ignored until you move the reference forward.",
@@ -15,7 +15,7 @@ export const TOOL_SEO_OVERRIDES_SCHENGEN: Record<string, ToolSeoOverride> = {
     ],
     aboutEs: [
       "La regla de corta estancia permite 90 días de presencia en cualquier ventana móvil de 180 días en el espacio Schengen. La ventana termina en la fecha de referencia y empieza 179 días antes: son 180 días de calendario.",
-      "Entrada y salida cuentan. Una estancia del 1 al 10 de enero son 10 días. Las estancias que se solapan cuentan una vez por día. Los días posteriores a la referencia no entran hasta que movés esa fecha.",
+      "Entrada y salida cuentan. Una estancia del 1 al 10 de enero son 10 días. Las estancias que se solapan cuentan una vez por día. Los días posteriores a la referencia no entran hasta que mueves esa fecha.",
       "Los días restantes son 90 menos los usados en esa ventana, con mínimo 0. El exceso es lo usado por encima de 90. Es un conteo para planificar, no una decisión de frontera ni un control de visado.",
     ],
     steps: [
@@ -25,10 +25,10 @@ export const TOOL_SEO_OVERRIDES_SCHENGEN: Record<string, ToolSeoOverride> = {
       "Copy the summary. Nothing is uploaded.",
     ],
     stepsEs: [
-      "Elegí la fecha de referencia, normalmente hoy o la salida prevista.",
-      "Agregá cada estancia con entrada y salida. Las dos fechas cuentan.",
-      "Leé días usados, días restantes y la primera fecha en que sale un día de la ventana.",
-      "Copiá el resumen. No se sube nada.",
+      "Elige la fecha de referencia, normalmente hoy o la salida prevista.",
+      "Agrega cada estancia con entrada y salida. Las dos fechas cuentan.",
+      "Lee días usados, días restantes y la primera fecha en que sale un día de la ventana.",
+      "Copia el resumen. No se sube nada.",
     ],
     faq: [
       {
@@ -71,7 +71,7 @@ export const TOOL_SEO_OVERRIDES_SCHENGEN: Record<string, ToolSeoOverride> = {
       },
       {
         q: "¿Es un resultado oficial de frontera?",
-        a: "No. Aplica en local el conteo publicado de 90 en 180. No revisa sellos, permisos de larga duración ni excepciones por país. Confirmá con fuentes oficiales antes de viajar.",
+        a: "No. Aplica en local el conteo publicado de 90 en 180. No revisa sellos, permisos de larga duración ni excepciones por país. Confirma con fuentes oficiales antes de viajar.",
       },
     ],
   },
