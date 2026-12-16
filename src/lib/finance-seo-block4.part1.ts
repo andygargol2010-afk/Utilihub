@@ -55,4 +55,65 @@ export const FINANCE_SEO_BLOCK4_PART1: Record<string, FinanceSeoBlock4> = {  cag
       },
     ],
   },
+
+  "tasa-interna-de-retorno": {
+    metaTitle: "IRR Calculator — Internal Rate of Return | UtiliHub",
+    metaTitleEs: "Calculadora de TIR — tasa interna de retorno | UtiliHub",
+    metaDescription:
+      "Free IRR calculator. Enter the initial investment, the annual cash flow, and the years to get the internal rate of return that makes the NPV zero. Formula, example, and FAQ.",
+    metaDescriptionEs:
+      "Calculadora de TIR gratis. Ingresa la inversión inicial, el flujo anual y los años para obtener la tasa interna de retorno que hace el VAN cero. Con fórmula, ejemplo y FAQ.",
+    intro:
+      "The internal rate of return (IRR) is the discount rate that makes the net present value of an investment zero. Enter the initial investment and the annual cash flow to get it instantly.",
+    introEs:
+      "La tasa interna de retorno (TIR) es la tasa de descuento que hace que el valor actual neto de una inversión sea cero. Ingresa la inversión inicial y el flujo anual para obtenerla al instante.",
+    about: [
+      "The IRR is the rate r that satisfies −C0 + Σ CFt / (1 + r)^t = 0. It answers a simple question: what annual return does this investment yield if held for the full term?",
+      "Example: 10,000 invested today that returns 3,000 per year for 5 years has an IRR of about 15.2%, because 3,000 × (1 − (1+r)^−5) / r = 10,000 at r ≈ 15.2%.",
+      "The decision rule: accept a project when its IRR is above your required rate (cost of capital or the return of the best alternative with similar risk).",
+    ],
+    aboutEs: [
+      "La TIR es la tasa r que cumple −C0 + Σ CFt / (1 + r)^t = 0. Responde una pregunta simple: ¿qué rentabilidad anual da esta inversión si se mantiene todo el plazo?",
+      "Ejemplo: 10.000 invertidos hoy que devuelven 3.000 al año durante 5 años tienen una TIR de unos 15,2%, porque 3.000 × (1 − (1+r)^−5) / r = 10.000 con r ≈ 15,2%.",
+      "La regla de decisión: acepta un proyecto cuando su TIR supera tu tasa exigida (costo de capital o el retorno de la mejor alternativa con riesgo similar).",
+    ],
+    steps: [
+      "Enter the initial investment (as a positive amount).",
+      "Enter the constant annual cash flow and the number of years.",
+      "Read the IRR and compare it with your required rate of return.",
+    ],
+    stepsEs: [
+      "Ingresa la inversión inicial (como monto positivo).",
+      "Ingresa el flujo anual constante y la cantidad de años.",
+      "Lee la TIR y compárala con tu tasa de retorno exigida.",
+    ],
+    faq: [
+      {
+        q: "What is the IRR?",
+        a: "The discount rate that makes the NPV equal to zero: it is the annual return the project yields if the cash flows arrive as expected.",
+      },
+      {
+        q: "How is the IRR calculated?",
+        a: "There is no closed formula in general; the tool solves NPV = 0 numerically (bisection). For a constant annuity you can solve 3,000 × (1 − (1+r)^−5) / r = 10,000 directly.",
+      },
+      {
+        q: "What are the limitations?",
+        a: "This calculator models one initial outlay and a constant annual cash flow. Projects with irregular or sign-changing cash flows can have several IRRs or none, so use the NPV as a cross-check.",
+      },
+    ],
+    faqEs: [
+      {
+        q: "¿Qué es la TIR?",
+        a: "La tasa de descuento que hace el VAN igual a cero: es la rentabilidad anual del proyecto si los flujos llegan según lo previsto.",
+      },
+      {
+        q: "¿Cómo se calcula la TIR?",
+        a: "En general no hay fórmula cerrada; la herramienta resuelve VAN = 0 numéricamente (bisección). Para una anualidad constante se puede despejar 3.000 × (1 − (1+r)^−5) / r = 10.000.",
+      },
+      {
+        q: "¿Cuáles son sus limitaciones?",
+        a: "Esta calculadora modela un desembolso inicial y un flujo anual constante. Proyectos con flujos irregulares o que cambian de signo pueden tener varias TIR o ninguna, así que usa el VAN como verificación.",
+      },
+    ],
+  },
 };
