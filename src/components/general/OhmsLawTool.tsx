@@ -54,7 +54,7 @@ export function OhmsLawTool({ locale = "en" }: { tool?: GeneralTool; locale?: Lo
   }
 
   const labels = es
-    ? { v: "Voltaje (V)", i: "Corriente (A)", r: "Resistencia (Ω)", result: "Resultado", enter: "Ingresá dos valores", invalid: "No se puede calcular (división por cero)", copy: "Copiar resultado", reset: "Reiniciar", copied: "Copiado" }
+    ? { v: "Voltaje (V)", i: "Corriente (A)", r: "Resistencia (Ω)", result: "Resultado", enter: "Ingresa dos valores", invalid: "No se puede calcular (división por cero)", copy: "Copiar resultado", reset: "Reiniciar", copied: "Copiado" }
     : { v: "Voltage (V)", i: "Current (A)", r: "Resistance (Ω)", result: "Result", enter: "Enter any two values", invalid: "Cannot calculate (division by zero)", copy: "Copy result", reset: "Reset", copied: "Copied" };
 
   return (
