@@ -9,7 +9,8 @@ import { type Props } from "./GameShell.part1";
 /** Arcade-style chrome. Ads must never be placed inside children (play surface). */
 export function GameShell({ game, locale = "en", children, toolbar, status }: Props) {
   const es = locale === "es";
-  const hub = es ? "/es/juegos" : "/games";
+  const pt = locale === "pt";
+  const hub = es ? "/es/juegos" : pt ? "/pt/jogos" : "/games";
   const title = gameName(game, locale);
   const related = relatedGames(game);
   const next = related[0];
@@ -25,12 +26,12 @@ export function GameShell({ game, locale = "en", children, toolbar, status }: Pr
           aria-label={es ? "Ruta de navegación" : "Breadcrumb"}
           className="mb-4 flex flex-wrap items-center gap-2 text-sm text-muted-foreground"
         >
-          <Link to={es ? "/es" : "/"} className="hover:text-foreground">
-            {es ? "Inicio" : "Home"}
+          <Link to={es ? "/es" : pt ? "/pt" : "/"} className="hover:text-foreground">
+            {es ? "Inicio" : pt ? "Início" : "Home"}
           </Link>
           <span aria-hidden>/</span>
           <Link to={hub} className="hover:text-foreground">
-            {es ? "Juegos" : "Games"}
+            {es ? "Juegos" : pt ? "Jogos" : "Games"}
           </Link>
           <span aria-hidden>/</span>
           <span className="text-foreground" aria-current="page">{title}</span>
@@ -48,7 +49,7 @@ export function GameShell({ game, locale = "en", children, toolbar, status }: Pr
             to={hub}
             className="inline-flex min-h-10 items-center justify-center rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2"
           >
-            {es ? "Todos los juegos" : "All games"}
+            {es ? "Todos los juegos" : pt ? "Todos os jogos" : "All games"}
           </Link>
         </header>
 
