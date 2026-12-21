@@ -52,7 +52,7 @@ export function ConsonantCounterTool({ locale = "en" }: { tool?: GeneralTool; lo
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">
         <p className="font-medium">{es ? "Ejemplos" : "Examples"}</p>
         <p>{es ? "\"hola\" → 2" : "\"hello\" → 3"}</p>
-        <p>{es ? "\"UtiliHub\" → 5" : "\"UtiliHub\" → 5"}</p>
+        <p>{es ? "\"UtiliHub\" → 4" : "\"UtiliHub\" → 4"}</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
