@@ -187,11 +187,14 @@ export function PathfinderGame({ locale = "en" }: { locale?: GameLocale }) {
             if (isStart) { bg = "bg-emerald-400"; extra = ""; }
             if (isGoal) { bg = "bg-rose-400"; extra = ""; }
 
+            const cellState = es
+              ? isStart ? "inicio" : isGoal ? "meta" : isWall ? "muro" : isPath ? "camino" : isFront ? "frontera" : isVis ? "visitado" : "libre"
+              : isStart ? "start" : isGoal ? "goal" : isWall ? "wall" : isPath ? "path" : isFront ? "frontier" : isVis ? "visited" : "empty";
             return (
               <button
                 key={k}
                 type="button"
-                aria-label={`cell ${r},${c}`}
+                aria-label={es ? `Celda fila ${r + 1}, columna ${c + 1}: ${cellState}` : `Cell row ${r + 1}, column ${c + 1}: ${cellState}`}
                 className={`pf-cell aspect-square rounded-[3px] ${bg} ${extra} transition-colors duration-100`}
                 onMouseDown={() => {
                   paintRef.current = true;
