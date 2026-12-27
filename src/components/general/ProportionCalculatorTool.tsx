@@ -25,10 +25,10 @@ export function ProportionCalculatorTool({ locale = "en" }: { tool?: GeneralTool
     if (a.trim() === "" && !isNaN(nb) && !isNaN(nc) && !isNaN(nx) && nx !== 0) {
       return { value: (nb * nc) / nx, label: "a" };
     }
-    if (b.trim() === "" && !isNaN(na) && !isNaN(nc) && !isNaN(nx) && na !== 0) {
+    if (b.trim() === "" && !isNaN(na) && !isNaN(nc) && !isNaN(nx) && nc !== 0) {
       return { value: (na * nx) / nc, label: "b" };
     }
-    if (c.trim() === "" && !isNaN(na) && !isNaN(nb) && !isNaN(nx) && nx !== 0) {
+    if (c.trim() === "" && !isNaN(na) && !isNaN(nb) && !isNaN(nx) && nb !== 0) {
       return { value: (na * nx) / nb, label: "c" };
     }
     if (x.trim() === "" && !isNaN(na) && !isNaN(nb) && !isNaN(nc) && na !== 0) {

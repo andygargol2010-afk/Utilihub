@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import type { GeneralTool } from "@/lib/general/types";
 
@@ -19,7 +20,7 @@ export function HourlyRateTool({ locale = "en" }: { tool?: GeneralTool; locale?:
   const totalHours = h * w;
   const valid = a >= 0 && h > 0 && w > 0;
   const hourly = valid && totalHours > 0 ? a / totalHours : 0;
-  const monthly = hourly * (h * 52 / 12);
+  const monthly = a / 12;
 
   const result = valid
     ? es

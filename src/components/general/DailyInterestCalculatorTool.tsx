@@ -45,7 +45,7 @@ export function DailyInterestCalculatorTool({ locale = "en" }: { tool?: GeneralT
   return (
     <div className="space-y-6">
       <div className="rounded-2xl border bg-muted/30 p-6 space-y-3">
-        <p className="text-sm text-muted-foreground">{es ? "Interés diario" : "Daily interest"}</p>
+        <p className="text-sm text-muted-foreground">{es ? "Interés total del período" : "Total interest for the period"}</p>
         {result !== null ? (
           <p className="text-3xl font-semibold">{result.toFixed(2)}</p>
         ) : (

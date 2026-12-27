@@ -14,7 +14,7 @@ export function RutChileTool({ locale = "en" }: { tool: GeneralTool; locale?: Lo
   const result = useMemo(() => checkRutChile(value), [value]);
 
   const statusText = (() => {
-    if (result.status === "empty") return es ? "Ingresá un RUT." : "Enter a RUT.";
+    if (result.status === "empty") return es ? "Ingresa un RUT." : "Enter a RUT.";
     if (result.error === "body") return es ? "Solo dígitos en el cuerpo y un verificador 0–9 o K." : "Body digits only, plus a 0–9 or K check digit.";
     if (result.error === "length") return es ? "El cuerpo debe tener 7 u 8 dígitos." : "The body must be 7 or 8 digits.";
     if (result.error === "digit") {

@@ -16,7 +16,7 @@ export function AirFryerCalculatorTool({ locale = "en" }: { tool: GeneralTool; l
 
   const copy = es
     ? {
-        help: "Convertí temperatura y tiempo de horno a un ajuste de freidora de aire, o al revés. Los presets aplican la baja habitual y un recorte de tiempo según la comida.",
+        help: "Convierte temperatura y tiempo de horno a un ajuste de freidora de aire, o al revés. Los presets aplican la baja habitual y un recorte de tiempo según la comida.",
         direction: "Sentido",
         ovenToAir: "Horno → freidora",
         airToOven: "Freidora → horno",
@@ -43,13 +43,13 @@ export function AirFryerCalculatorTool({ locale = "en" }: { tool: GeneralTool; l
         copy: "Copiar resultado",
         copied: "Copiado",
         reset: "Reiniciar",
-        empty: "Completá temperatura y tiempo para ver el ajuste.",
-        invalid: "Usá números válidos. La temperatura y el tiempo tienen que ser mayores que cero.",
+        empty: "Completa temperatura y tiempo para ver el ajuste.",
+        invalid: "Usa números válidos. La temperatura y el tiempo tienen que ser mayores que cero.",
         cutRange: "El recorte de tiempo tiene que estar entre 0 y 80%.",
         deltaRange: "La baja de temperatura tiene que estar entre 0 y 60° en la unidad elegida.",
-        hot: "Queda por encima de 200°C. Muchas freidoras no llegan: usá el máximo del equipo y sumá unos minutos.",
-        cool: "Queda por debajo de 80°C. Puede no dorar; subí la temperatura si el manual lo permite.",
-        poultry: "En pollo, confirmá 74°C (165°F) en la parte más gruesa. Este número no garantiza el punto.",
+        hot: "Queda por encima de 200°C. Muchas freidoras no llegan: usa el máximo del equipo y suma unos minutos.",
+        cool: "Queda por debajo de 80°C. Puede no dorar; sube la temperatura si el manual lo permite.",
+        poultry: "En pollo, confirma 74°C (165°F) en la parte más gruesa. Este número no garantiza el punto.",
         min: "min",
       }
     : {
@@ -104,12 +104,12 @@ export function AirFryerCalculatorTool({ locale = "en" }: { tool: GeneralTool; l
   const notes: Record<PresetId, string> = es
     ? {
         general: "Punto de partida de manuales: unos 20°C menos y revisar un 20% antes. No apiles la cubeta.",
-        fries: "Sacudí la cubeta a la mitad. Una sola capa dora más parejo.",
-        veg: "Las verduras sueltan agua: no llenes la cubeta y revisá el dorado.",
-        chicken: "Bajá menos la temperatura para que el centro se cocine. Confirmá 74°C internos.",
-        fish: "El pescado se pasa rápido. Revisá antes y no lo des vuelta si se desarma.",
+        fries: "Sacude la cubeta a la mitad. Una sola capa dora más parejo.",
+        veg: "Las verduras sueltan agua: no llenes la cubeta y revisa el dorado.",
+        chicken: "Baja menos la temperatura para que el centro se cocine. Confirma 74°C internos.",
+        fish: "El pescado se pasa rápido. Revisa antes y no lo des vuelta si se desarma.",
         bake: "Los bizcochos suben menos que en horno. No uses moldes que tapen el flujo de aire.",
-        frozen: "No descongeles si el paquete dice que va directo. Separá las piezas a la mitad.",
+        frozen: "No descongeles si el paquete dice que va directo. Separa las piezas a la mitad.",
         reheat: "Ya está cocido: menos tiempo y una pasada corta para recuperar textura.",
       }
     : {

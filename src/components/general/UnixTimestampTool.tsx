@@ -7,6 +7,17 @@ type Locale = "en" | "es";
 const fieldClass = "w-full rounded-xl border bg-background px-3 py-3 text-base";
 const buttonClass = "h-11 rounded-xl border px-3 text-sm font-medium hover:bg-muted";
 
+function pad2(n: number) {
+  return String(n).padStart(2, "0");
+}
+
+// datetime-local expects LOCAL time. toISOString() is UTC and shifts the
+// filled value by the UTC offset (e.g. -3 h in America), producing a wrong
+// timestamp when converted back.
+function localDateTimeInput(d: Date) {
+  return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}T${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+}
+
 export function UnixTimestampTool({ locale = "en" }: { tool: GeneralTool; locale?: Locale }) {
   const es = locale === "es";
   const [tsInput, setTsInput] = useState(UNIX_SAMPLE_TS);
@@ -89,7 +100,7 @@ export function UnixTimestampTool({ locale = "en" }: { tool: GeneralTool; locale
         <button
           type="button"
           className={buttonClass}
-          onClick={() => setDateInput(new Date().toISOString().slice(0, 16))}
+          onClick={() => setDateInput(localDateTimeInput(new Date()))}
         >
           {es ? "Ahora" : "Now"}
         </button>

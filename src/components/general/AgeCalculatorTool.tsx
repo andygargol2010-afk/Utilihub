@@ -12,7 +12,11 @@ export function AgeCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
   const [copied, setCopied] = useState(false);
 
   const result = useMemo(() => {
-    const birth = new Date(birthDate);
+    // Parse the picked calendar date as a LOCAL date. new Date("YYYY-MM-DD")
+    // parses as UTC midnight, which shifts the date a day back in UTC- timezones.
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(birthDate);
+    if (!match) return null;
+    const birth = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
     if (isNaN(birth.getTime())) return null;
     const now = new Date();
     if (birth > now) return null;
@@ -49,6 +53,10 @@ export function AgeCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
     setCopied(false);
   }
 
+  // Local today as YYYY-MM-DD, so "today" is selectable in any timezone.
+  const now = new Date();
+  const todayLocal = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
   return (
     <div className="space-y-6">
       <div className="rounded-2xl border bg-muted/30 p-6 space-y-3">
@@ -73,7 +81,7 @@ export function AgeCalculatorTool({ locale = "en" }: { tool?: GeneralTool; local
           value={birthDate}
           onChange={(e) => setBirthDate(e.target.value)}
           className={fieldClass}
-          max={new Date().toISOString().split("T")[0]}
+          max={todayLocal}
         />
       </label>
 

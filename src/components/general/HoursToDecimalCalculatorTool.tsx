@@ -92,7 +92,7 @@ export function HoursToDecimalCalculatorTool({ locale = "en" }: { tool?: General
       <p className="text-sm text-muted-foreground">
         {es
           ? "Convierte horas y minutos a horas en formato decimal (útil para nóminas y facturación)."
-          : "Convert hours and minutes to decimal hours (useful for payroll and billing)."}
+          : "Converts hours and minutes to decimal hours (useful for payroll and billing)."}
       </p>
 
       <div className="rounded-xl border bg-muted/20 p-4 text-sm space-y-2">

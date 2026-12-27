@@ -71,7 +71,7 @@ export function DueDateCalculatorTool({ locale = "en" }: { tool?: GeneralTool; l
             </p>
           </>
         ) : (
-          <p className="text-sm text-muted-foreground">{es ? "Ingresá una fecha de última regla válida en el pasado" : "Enter a valid past last menstrual period date"}</p>
+          <p className="text-sm text-muted-foreground">{es ? "Ingresa una fecha de última regla válida en el pasado" : "Enter a valid past last menstrual period date"}</p>
         )}
       </div>
 

@@ -53,7 +53,7 @@ export function PercentageErrorCalculatorTool({ locale = "en" }: { tool?: Genera
           </p>
         ) : (
           <p className="text-sm text-muted-foreground">
-            {es ? "Ingresá ambos valores numéricos" : "Enter both numeric values"}
+            {es ? "Ingresa ambos valores numéricos" : "Enter both numeric values"}
           </p>
         )}
       </div>

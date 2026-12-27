@@ -246,7 +246,7 @@ export function DewPointTool({ locale = "en" }: { tool: GeneralTool; locale?: Lo
         </div>
         <p className="text-sm text-muted-foreground">
           {es ? "Herramientas relacionadas: " : "Related tools: "}
-          <a className="underline" href={es ? "/es/herramientas/calculadora-sensacion-termica" : "/tools/heat-index-and-wind-chill"}>
+          <a className="underline" href={es ? "/es/herramientas/calculadora-sensacion-termica" : "/tools/calculadora-sensacion-termica"}>
             {es ? "Sensación térmica / índice de calor" : "Heat index & wind chill"}
           </a>
           {" · "}

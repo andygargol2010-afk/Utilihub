@@ -1,4 +1,3 @@
-import type { ToolSeoOverride } from "./tool-seo-overrides";
 
 export const TOOL_SEO_OVERRIDES_MORSE: Record<string, ToolSeoOverride> = {
   "traductor-morse": {
@@ -7,7 +6,7 @@ export const TOOL_SEO_OVERRIDES_MORSE: Record<string, ToolSeoOverride> = {
     metaDescription:
       "Translate text to ITU Morse and decode Morse back to letters. Word gaps use a slash. Unknown letters are rejected. Runs locally.",
     metaDescriptionEs:
-      "Traducí texto a Morse ITU y decodificá Morse a letras. El espacio entre palabras es una barra. Las letras desconocidas se rechazan. Corre en el navegador.",
+      "Traduce texto a Morse ITU y decodifica Morse a letras. El espacio entre palabras es una barra. Las letras desconocidas se rechazan. Corre en el navegador.",
     about: [
       "International Morse (ITU) maps A–Z, 0–9, and common punctuation to dots and dashes. This is not Braille and not a radio trainer.",
       "Letters inside a word are separated by a space. Words are separated by a slash, so HELLO WORLD becomes .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
@@ -24,9 +23,9 @@ export const TOOL_SEO_OVERRIDES_MORSE: Record<string, ToolSeoOverride> = {
       "Copy the result. Empty input does not invent a code.",
     ],
     stepsEs: [
-      "Escribí texto o Morse. SOS y HELLO WORLD son ejemplos.",
-      "Cambiá la dirección para decodificar una cadena con barras entre palabras.",
-      "Copiá el resultado. Una entrada vacía no inventa código.",
+      "Escribe texto o Morse. SOS y HELLO WORLD son ejemplos.",
+      "Cambia la dirección para decodificar una cadena con barras entre palabras.",
+      "Copia el resultado. Una entrada vacía no inventa código.",
     ],
     faq: [
       { q: "Is this the same as Braille?", a: "No. Braille is a cell grid. Morse is dots and dashes with letter spaces and a slash between words." },

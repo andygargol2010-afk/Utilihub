@@ -107,7 +107,7 @@ export function OhmsLawCalculatorTool({ locale = "en" }: { tool?: GeneralTool; l
 
       <p className="text-sm text-muted-foreground">
         {es
-          ? "V = I × R. Calculá cualquiera de las tres magnitudes a partir de las otras dos."
+          ? "V = I × R. Calcula cualquiera de las tres magnitudes a partir de las otras dos."
           : "V = I × R. Calculate any of the three quantities from the other two."}
       </p>
 
